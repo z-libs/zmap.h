@@ -13,24 +13,24 @@ Running...
 => Generating Data (1000000 items)...
 
 => Benchmark: Insertion (1000000 items)
-[UTHASH Insert] Time: 0.1528s
-[ZMAP Insert]   Time: 0.1224s
-   SUMMARY: ZMAP was 1.25x FASTER than UTHASH.
+[UTHASH Insert] Time: 0.1236s
+[ZMAP Insert]   Time: 0.1098s
+   SUMMARY: ZMAP was 1.13x FASTER than UTHASH.
 
 => Benchmark: Lookup Hit (1000000 items)
-[UTHASH Hit]    Time: 0.0885s (Found: 1000000)
-[ZMAP Hit]      Time: 0.0426s (Found: 1000000)
-   SUMMARY: ZMAP was 2.08x FASTER than UTHASH.
+[UTHASH Hit]    Time: 0.0750s (Found: 1000000)
+[ZMAP Hit]      Time: 0.0355s (Found: 1000000)
+   SUMMARY: ZMAP was 2.11x FASTER than UTHASH.
 
 => Benchmark: Lookup Miss (1000000 items)
-[UTHASH Miss]   Time: 0.1304s (Found: 0)
-[ZMAP Miss]     Time: 0.0393s (Found: 0)
-   SUMMARY: ZMAP was 3.32x FASTER than UTHASH.
+[UTHASH Miss]   Time: 0.1064s (Found: 0)
+[ZMAP Miss]     Time: 0.0373s (Found: 0)
+   SUMMARY: ZMAP was 2.85x FASTER than UTHASH.
 
 => Benchmark: Deletion (All items)
-[UTHASH Delete] Time: 0.0773s
-[ZMAP Delete]   Time: 0.0024s
-   SUMMARY: ZMAP was 31.70x FASTER than UTHASH.
+[UTHASH Delete] Time: 0.0590s
+[ZMAP Delete]   Time: 0.0008s
+   SUMMARY: ZMAP was 75.04x FASTER than UTHASH.
 => Compiling String Benchmark...
 gcc -O3 -o benchmarks/c/bench_uthash_str benchmarks/c/bench_uthash_str.c -I. -Ibenchmarks/c
 Running...
@@ -38,24 +38,24 @@ Running...
 => Generating Data (1000000 strings)...
 
 => Benchmark String: Insertion (1000000 items)
-[UTHASH Insert] Time: 0.3234s
-[ZMAP Insert]   Time: 0.2275s
-   SUMMARY: ZMAP was 1.42x FASTER than UTHASH.
+[UTHASH Insert] Time: 0.2597s
+[ZMAP Insert]   Time: 0.1723s
+   SUMMARY: ZMAP was 1.51x FASTER than UTHASH.
 
 => Benchmark String: Lookup Hit (1000000 items)
-[UTHASH Hit]    Time: 0.2502s (Found: 1000000)
-[ZMAP Hit]      Time: 0.0943s (Found: 1000000)
-   SUMMARY: ZMAP was 2.65x FASTER than UTHASH.
+[UTHASH Hit]    Time: 0.2671s (Found: 1000000)
+[ZMAP Hit]      Time: 0.0815s (Found: 1000000)
+   SUMMARY: ZMAP was 3.28x FASTER than UTHASH.
 
 => Benchmark String: Lookup Miss (1000000 items)
-[UTHASH Miss]   Time: 0.3309s (Found: 0)
-[ZMAP Miss]     Time: 0.0894s (Found: 0)
-   SUMMARY: ZMAP was 3.70x FASTER than UTHASH.
+[UTHASH Miss]   Time: 0.3499s (Found: 0)
+[ZMAP Miss]     Time: 0.0893s (Found: 0)
+   SUMMARY: ZMAP was 3.92x FASTER than UTHASH.
 
 => Benchmark String: Deletion (All items)
-[UTHASH Delete] Time: 0.0826s
-[ZMAP Delete]   Time: 0.0031s
-   SUMMARY: ZMAP was 27.06x FASTER than UTHASH.
+[UTHASH Delete] Time: 0.0604s
+[ZMAP Delete]   Time: 0.0011s
+   SUMMARY: ZMAP was 53.22x FASTER than UTHASH.
 => Compiling Bitcoin Benchmark...
 gcc -O3 -o benchmarks/c/bench_uthash_btc benchmarks/c/bench_uthash_btc.c -I. -Ibenchmarks/c
 Running...
@@ -63,24 +63,24 @@ Running...
 => Generating Data (TxIDs: 500000)...
 
 => Benchmark BTC: Insertion (500000 items)
-[UTHASH Insert] Time: 0.0933s
-[ZMAP Insert]   Time: 0.1162s
-   SUMMARY: ZMAP was 1.25x SLOWER than UTHASH.
+[UTHASH Insert] Time: 0.0677s
+[ZMAP Insert]   Time: 0.0943s
+   SUMMARY: ZMAP was 1.39x SLOWER than UTHASH.
 
 => Benchmark BTC: Lookup Hit (500000 items)
-[UTHASH Hit]    Time: 0.0804s (Found: 500000)
-[ZMAP Hit]      Time: 0.0286s (Found: 500000)
-   SUMMARY: ZMAP was 2.81x FASTER than UTHASH.
+[UTHASH Hit]    Time: 0.0675s (Found: 500000)
+[ZMAP Hit]      Time: 0.0202s (Found: 500000)
+   SUMMARY: ZMAP was 3.34x FASTER than UTHASH.
 
 => Benchmark BTC: Lookup Miss (500000 items)
-[UTHASH Miss]   Time: 0.1355s (Found: 0)
-[ZMAP Miss]     Time: 0.0206s (Found: 0)
-   SUMMARY: ZMAP was 6.59x FASTER than UTHASH.
+[UTHASH Miss]   Time: 0.0977s (Found: 0)
+[ZMAP Miss]     Time: 0.0191s (Found: 0)
+   SUMMARY: ZMAP was 5.10x FASTER than UTHASH.
 
 => Benchmark BTC: Deletion (All items)
-[UTHASH Delete] Time: 0.0339s
-[ZMAP Delete]   Time: 0.0028s
-   SUMMARY: ZMAP was 11.95x FASTER than UTHASH.
+[UTHASH Delete] Time: 0.0256s
+[ZMAP Delete]   Time: 0.0011s
+   SUMMARY: ZMAP was 24.20x FASTER than UTHASH.
 => Compiling Bitcoin (Large) Benchmark...
 gcc -O3 -o benchmarks/c/bench_uthash_btc_large benchmarks/c/bench_uthash_btc_large.c -I. -Ibenchmarks/c
 Running...
@@ -89,21 +89,21 @@ Running...
    (This may take several seconds...)
 
 => Benchmark BTC: Insertion (10000000 items)
-[UTHASH Insert] Time: 3.0359s
-[ZMAP Insert]   Time: 2.6006s
-   SUMMARY: ZMAP was 1.17x FASTER than UTHASH.
+[UTHASH Insert] Time: 2.4226s
+[ZMAP Insert]   Time: 2.4379s
+   SUMMARY: ZMAP was 1.01x SLOWER than UTHASH.
 
 => Benchmark BTC: Lookup Hit (10000000 items)
-[UTHASH Hit]    Time: 2.2208s (Found: 10000000)
-[ZMAP Hit]      Time: 0.7412s (Found: 10000000)
-   SUMMARY: ZMAP was 3.00x FASTER than UTHASH.
+[UTHASH Hit]    Time: 1.9686s (Found: 10000000)
+[ZMAP Hit]      Time: 0.6441s (Found: 10000000)
+   SUMMARY: ZMAP was 3.06x FASTER than UTHASH.
 
 => Benchmark BTC: Lookup Miss (10000000 items)
-[UTHASH Miss]   Time: 2.9536s (Found: 0)
-[ZMAP Miss]     Time: 0.6159s (Found: 0)
-   SUMMARY: ZMAP was 4.80x FASTER than UTHASH.
+[UTHASH Miss]   Time: 2.3766s (Found: 0)
+[ZMAP Miss]     Time: 0.6105s (Found: 0)
+   SUMMARY: ZMAP was 3.89x FASTER than UTHASH.
 
 => Benchmark BTC: Deletion (All items)
-[UTHASH Delete] Time: 1.3204s
-[ZMAP Delete]   Time: 0.0610s
-   SUMMARY: ZMAP was 21.63x FASTER than UTHASH.
+[UTHASH Delete] Time: 0.8233s
+[ZMAP Delete]   Time: 0.0199s
+   SUMMARY: ZMAP was 41.38x FASTER than UTHASH.
